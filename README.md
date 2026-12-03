@@ -1,91 +1,58 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=OwnPath.AI_MI_Profile" />
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/profile-header-compact.svg">
+  <img alt="own-path. I study how language models work and build tools to test what I find. Research: Unveil. Agent tooling: Orion and opstack. Applied AI: Meridian." src="assets/profile-header.svg" width="100%">
+</picture>
 
-<h1 align="center">
-  <img src="assets/avatar.jpg" width="150" height="150" alt="Own Path" />
-  <br/>
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=5000&lines=Hi+There!+%F0%9F%91%8B;I'm+Own+Path;AI%2FML+Engineer+%F0%9F%A4%96;Mech+Interp+Researcher+%F0%9F%94%AC;Unveiling+Intelligence" alt="Typing animation" />
-</h1>
+[Experience](#experience) · [Featured Project](#featured-project) · [All public repositories](https://github.com/own-path?tab=repositories)
 
-<h3 align="center">🇨🇦 AI/ML Engineer | Mechanistic Interpretability Researcher | Autonomous AI Systems</h3>
+## About Me
 
-<p align="center">
-  I take language models apart to understand how they work, and build the tools and agents that make that research faster.
-</p>
+- **Founder of 4thWall Labs**, an AI safety studio doing alignment research informed by mechanistic interpretability
+- **MS in Data Science** at the University of Pittsburgh
+- **Languages** · English and French
 
----
+## Experience
 
-## 🎓 About Me
-
-- 🧪 **Founder of 4thWall Labs** — an AI safety studio doing mechanistically-informed alignment research
-- 🎓 **MS in Data Science** at the University of Pittsburgh
-- 🌍 **Languages:** English & French
-
-## 💼 Experience
-
-**ML Engineer @ CIBC** · *Aug 2026 – Present*<br/>
+**ML Engineer @ CIBC** · *Aug 2026 – Present*<br>
 Building machine learning systems for the bank.
 
-**Insights Analyst Intern, AI Team @ Simplii Financial** · *May – Aug 2026*<br/>
+**Insights Analyst Intern, AI Team @ Simplii Financial** · *May – Aug 2026*<br>
 Built NLP classifiers and a contact-centre analytics tool in Databricks.
 
-**Founder @ 4thWall Labs** · *Present*<br/>
-Building `[un]veil`, an autonomous interpretability research agent.
+**Founder @ 4thWall Labs** · *Present*<br>
+Building Unveil, a desktop workspace for running interpretability experiments and tracing findings back to the evidence.
 
----
+## Tech Stack
 
-## 🛠 Tech Stack
+**ML & interpretability** · Python, PyTorch, Hugging Face · activation patching, circuit analysis, sparse autoencoders, logit lens
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+**Data engineering** · SQL, Databricks, Apache Spark
 
-`Activation Patching` · `Circuit Analysis` · `SAE Decomposition` · `Logit Lens`
+**Tools & infrastructure** · TypeScript, Rust, Docker, AWS
 
----
+## Featured Project
 
-## 🚀 Featured Project
+### [Unveil](https://github.com/own-path/unveil-public)
 
-### 🔬 [[un]veil](https://github.com/own-path/unveil-public)
+Ask a question about model behavior. Unveil helps you turn it into a hypothesis, run experiments, and trace each finding back to the run that supports it.
 
-An autonomous research agent for mechanistic interpretability: it probes model internals, runs experiments, and writes up what it finds.
+[View project](https://github.com/own-path/unveil-public) · [Download Unveil →](https://github.com/own-path/unveil-public/releases/latest)
 
-<a href="https://github.com/own-path/unveil-public">
-  <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" />
-</a>
+### More projects
 
----
+- **[Meridian](https://meridian-landing-production.up.railway.app/)** is a map-based housing research app. Specialist agents compare neighbourhoods using evidence about rent, commute, and daily life.
+- **[Orion](https://github.com/own-path/Orion-AI)** uses live Solana data to answer questions about wallets and transactions from the terminal.
+- **[opstack](https://github.com/own-path/opstack)** packages a curated skill library with repeatable workflows for coding agents.
+- **[TensorTonic Solutions](https://github.com/own-path/TensorTonic-Solutions)** implements ML fundamentals from scratch, including Adam, k-means, and policy-gradient loss.
 
-## 🔭 Currently Exploring
+## Currently Exploring
 
-- 🧠 **Circuits & features** — how LLMs represent and compute, via activation patching and sparse autoencoders
-- 🌐 **Multilingual models** — how representations are shared (or not) across languages
-- 🤖 **Automated interpretability** — agents that run the research loop end to end
+- **Circuits and features** · how language models represent information, using activation patching and sparse autoencoders
+- **Multilingual models** · which representations models share across languages
+- **Automated interpretability** · how agents can run the research loop end to end
 
----
+## Let's Connect
 
-## 📫 Let's Connect!
+[LinkedIn](https://www.linkedin.com/in/darylwanji) · [Email](mailto:daryl.wanji@gmail.com)
 
-<div align="center">
-  <a href="mailto:daryl.wanji@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/darylwanji">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/own-path">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=18&center=true&vCenter=true&width=400&height=50&duration=4000&lines=Always+Learning%2C+Always+Building;Unveiling+AI+Internals;Driven+by+Discovery" alt="Footer animation" />
-</div>
+<img src="assets/typing-footer.svg" width="310" height="25" alt="Always Learning, Always Building · Unveiling AI Internals · Driven by Discovery">
