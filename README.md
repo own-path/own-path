@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 640px)" srcset="assets/profile-header-compact.svg">
-  <img alt="own-path. I study how language models work and build tools to test what I find. Research: Unveil. Agent tooling: Orion and opstack. Applied AI: Meridian." src="assets/profile-header.svg" width="100%">
+  <img alt="Daryl. I study how language models work and build tools to test what I find. Research: Unveil. Agent tooling: Orion and opstack. Applied AI: Meridian." src="assets/profile-header.svg" width="100%">
 </picture>
 
 [Experience](#experience) · [Featured Project](#featured-project) · [All public repositories](https://github.com/own-path?tab=repositories)
